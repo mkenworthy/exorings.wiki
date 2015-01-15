@@ -1,5 +1,7 @@
 Welcome to the exorings wiki!
 
+![](https://raw.githubusercontent.com/mkenworthy/exorings/master/images/j1407_ring_model.png)
+
 # Quick Start
 
 # Making Figures
