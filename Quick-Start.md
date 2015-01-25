@@ -1,4 +1,4 @@
-# A Quick Introduction to Exoring Fitting
+# Quick Start to Exoring Fitting
 
 Matthew Kenworthy, Leiden Observatory, 2015 Jan 22
 Email: kenworthy@strw.leidenuniv.nl
