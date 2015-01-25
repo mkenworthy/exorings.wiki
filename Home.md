@@ -1,16 +1,9 @@
-Welcome to the exorings wiki!
-
+To start experimenting with the ring fitting routines with the data from J1407, go to the [Quick Start](../Quick-Start)
 ![](https://raw.githubusercontent.com/mkenworthy/exorings/master/images/j1407_ring_model.png)
-
-# Quick Start
-
-# Making Figures
-
-# Bored of the Rings
 
 # What to Cite
 
-The original discovery paper is [Mamajek et al. (2013)](http://adsabs.harvard.edu/abs/2012AJ....143...72M), and should be the first thing to cite when discussing J1407.
+The original discovery paper is [Mamajek et al. (2013)](http://adsabs.harvard.edu/abs/2012AJ....143...72M), and should be cited when discussing J1407.
 
 There were small but significant systematic errors in the data from SuperWASP due to J1407 being located right at the very corner of three of the cameras. We wrote a custom Python routine to calibrate out these errors and to additionally remove a periodic variation in the stellar signal due to starspots, and this is all detailed in [van Werkhoven, Kenworthy and Mamajek (2014)](http://adsabs.harvard.edu/abs/2014MNRAS.441.2845V).
 
