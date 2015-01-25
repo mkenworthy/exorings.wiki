@@ -1,4 +1,5 @@
 To start experimenting with the ring fitting routines with the data from J1407, go to the [Quick Start](../Quick-Start)
+
 ![](https://raw.githubusercontent.com/mkenworthy/exorings/master/images/j1407_ring_model.png)
 
 # What to Cite
