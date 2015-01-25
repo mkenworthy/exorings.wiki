@@ -1,7 +1,5 @@
 To start experimenting with the ring fitting routines with the data from J1407, go to the [Quick Start](../Quick-Start)
 
-![](https://raw.githubusercontent.com/mkenworthy/exorings/master/images/j1407_ring_model.png)
-
 # What to Cite
 
 The original discovery paper is [Mamajek et al. (2013)](http://adsabs.harvard.edu/abs/2012AJ....143...72M), and should be cited when discussing J1407.
